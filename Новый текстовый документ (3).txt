@@ -1,0 +1,4 @@
+1) saytni lotidin o'zbek and ingliz tili
+2) biz bilan bog'lanish algoridim
+3) django rest fremawork 
+4) oyinlarni fayil bor cs-1,6  

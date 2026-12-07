@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUGX - Create Account</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/css/singup.css">
+
+</head>
+
+<body>
+
+<header>
+    <a href="index.html" class="logo">✖ LUXBOX</a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Our Shop</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="register.html" class="sign-btn">SIGN IN</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <div class="register-box">
+
+        <h1>Create Account</h1>
+
+        <p class="subtitle">
+            Join LUXBOX Gaming today!
+        </p>
+
+        <form id="registerForm">
+
+            <div class="input-group">
+                <label for="name">Full Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter your name"
+                    required
+                >
+            </div>
+
+            <div class="input-group">
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required
+                >
+            </div>
+
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Create a password"
+                    minlength="8"
+                    required
+                >
+            </div>
+
+            <button type="submit" class="submit-btn">
+                CREATE ACCOUNT
+            </button>
+
+        </form>
+
+        <div class="login">
+            Already have an account?
+            <a href="register.html">Sign In</a>
+        </div>
+
+    </div>
+
+</main>
+
+<footer>
+    Copyright © 2026 LUXBOX Gaming. All rights reserved.
+</footer>
+<script src="./assets/js/account.js"></script>
+
+</body>
+</html>
